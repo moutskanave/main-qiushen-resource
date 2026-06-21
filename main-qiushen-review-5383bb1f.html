@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>球神直播 · 从观看到共鸣</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #fafbfc;
+      color: #1e2a3a;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif;
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 740px;
+      width: 90%;
+      margin: 0 auto;
+      padding: 2.8rem 0 3rem;
+      flex: 1;
+    }
+
+    /* hero 横幅 —— 杂志式宽幅但克制 */
+    .hero {
+      background: #eef2f7;
+      border-radius: 28px;
+      padding: 2.6rem 2.2rem 2.2rem;
+      margin-bottom: 3rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+      transition: background 0.2s;
+    }
+
+    .hero h1 {
+      font-size: 2.1rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      color: #0b1e2e;
+      margin-bottom: 0.6rem;
+      line-height: 1.3;
+    }
+
+    .hero .sub {
+      font-size: 1rem;
+      color: #526477;
+      border-top: 1px solid #d9e0e8;
+      display: inline-block;
+      padding-top: 0.5rem;
+      margin-top: 0.3rem;
+    }
+
+    /* 段落区域 */
+    section {
+      margin-bottom: 2.8rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      letter-spacing: 0.3px;
+      color: #102a3c;
+      border-left: 3px solid #7899b0;
+      padding-left: 1rem;
+    }
+
+    p {
+      margin-bottom: 1.3rem;
+      color: #2c3f53;
+    }
+
+    .intro-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 1.8rem 1.8rem 1.2rem;
+      box-shadow: 0 4px 12px rgba(0, 20, 40, 0.03);
+      margin-top: 1rem;
+    }
+
+    .intro-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin: 1.4rem 0 0.6rem;
+    }
+
+    .feature-item {
+      background: white;
+      border-radius: 24px;
+      padding: 1.2rem 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+      border: 1px solid #edf2f8;
+      transition: all 0.1s ease;
+    }
+
+    .feature-item .label {
+      font-weight: 500;
+      font-size: 1rem;
+      display: block;
+      margin-bottom: 0.2rem;
+      color: #1b3347;
+    }
+
+    .feature-item .desc {
+      font-size: 0.9rem;
+      color: #4b627d;
+      line-height: 1.5;
+    }
+
+    .faq-preview {
+      background: #f4f8fd;
+      border-radius: 20px;
+      padding: 1.5rem 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .faq-preview summary {
+      font-weight: 500;
+      cursor: default;
+      margin-bottom: 0.4rem;
+      color: #123042;
+    }
+
+    .faq-preview p {
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #dfe7f0;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #405b76;
+    }
+
+    .footer-note a {
+      color: #1e4b66;
+      text-decoration: none;
+      font-weight: 450;
+      border-bottom: 1px dashed #b4c9db;
+    }
+
+    .footer-note a:hover {
+      border-bottom: 1px solid #1e4b66;
+    }
+
+    /* 响应式 */
+    @media (max-width: 540px) {
+      .page {
+        padding: 1.8rem 0 2rem;
+      }
+      .hero {
+        padding: 1.8rem 1.2rem;
+      }
+      .hero h1 {
+        font-size: 1.7rem;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .hero {
+        border-radius: 20px;
+      }
+      .intro-card {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- hero 横幅 杂志感 -->
+    <div class="hero">
+      <h1>球神直播 · 场边视角</h1>
+      <div class="sub">一个关于赛事与陪伴的站点</div>
+    </div>
+
+    <!-- 背景说明 可信角度 -->
+    <section>
+      <h2>站点由来</h2>
+      <div class="intro-card">
+        <p>在信息芜杂的直播环境里，找到一个稳定、清朗的观赛入口并不容易。<a href="https://main-qiushen.com">球神直播</a>最初便是基于这样的朴素愿望：聚合真实可用的赛事信号，同时保持对内容来源的审慎筛选。没有夸大的头衔，也不引导过量点击，只希望为有需要的观众提供一个可靠的方向。</p>
+        <p>这个站点并非官方平台，而是一个由长期关注体育直播的爱好者维护的信息索引。我们不对任何第三方源做保证，但会持续检查链接状态，并标注明显的提示。你可以把它看作一张经过初步梳理的节目单——仅此而已，但足够坦诚。</p>
+      </div>
+    </section>
+
+    <!-- 三段自然介绍 侧重特点与场景 -->
+    <section>
+      <h2>内容特点</h2>
+      <p>覆盖的联赛范围不算最广，但多数主流足球、篮球赛事均有呈现。页面结构保持简洁，不堆砌弹窗或虚假倒计时。每一场比赛都会注明信号来源类型（例如：国内转播商 / 公共流），方便你自行判断延迟与画质。</p>
+      <p>在最近一次调整中，我们优化了移动端的赛事时间表，现在从手机浏览器打开也能快速找到正在进行的比赛。同时去掉了若干失效链接，并补充了新的备用线路。</p>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <span class="label">赛事筛选</span>
+          <span class="desc">按日期、联赛或关注球队快速定位</span>
+        </div>
+        <div class="feature-item">
+          <span class="label">信号备注</span>
+          <span class="desc">标注清晰，减少试错成本</span>
+        </div>
+        <div class="feature-item">
+          <span class="label">低干扰界面</span>
+          <span class="desc">无强制弹窗，专注内容本身</span>
+        </div>
+        <div class="feature-item">
+          <span class="label">定期维护</span>
+          <span class="desc">站点每轮赛事前会做可用性检查</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第三段 使用场景 + 可信补充 -->
+    <section>
+      <h2>适合谁用</h2>
+      <p>如果你只是想找一场比赛的稳定直播，而不想在搜索引擎里反复试错；或者你习惯用电脑或平板看球，希望有一个干净的导航页——那么<a href="https://main-qiushen.com">球神直播</a>或许能帮你节省一些时间。不需要注册，也没有会员墙，打开即可看到当前可用的信号列表。</p>
+      <p>我们也收到过不少反馈，说“链接点进去是英文界面”或“有广告”。事实上，我们收录的源来自不同地区，部分海外转播页面自带当地广告，这不在我们控制范围内。站点本身的介绍页会明确标注这些注意事项，帮助你做出选择。</p>
+
+      <!-- FAQ摘要 自然融入 -->
+      <div class="faq-preview">
+        <details>
+          <summary>常见疑问摘要</summary>
+          <p><strong>是否需要安装软件？</strong> 不需要，所有信号均在浏览器内观看。</p>
+          <p><strong>为什么有些比赛找不到？</strong> 我们只收录了可验证的信号，部分低关注度赛事可能暂未覆盖。</p>
+          <p><strong>链接打不开怎么办？</strong> 可尝试更换备用线路，或稍后刷新，比赛前后信号会动态更新。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 页尾访问提示 自然语气 -->
+    <div class="footer-note">
+      <p>如果你想亲自感受一下页面的编排方式，可以前往 <a href="https://main-qiushen.com">球神直播</a> 浏览当前赛事列表。没有催促的意思——站点就在那里，当你有需要的时候，自然会想起它。</p>
+    </div>
+  </div>
+</body>
+</html>
